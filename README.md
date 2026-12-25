@@ -31,3 +31,4 @@ This project explores Netflix movies and TV shows using Tableau to understand co
 Vinodhini C
 
 "GitHub" (https://github.com/16vinodhini)
+"Dashboard" (https://public.tableau.com/app/profile/vinodhini.c7323/viz/Netflix_17840099317970/Dashboard3)
