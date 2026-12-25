@@ -26,6 +26,9 @@ This project explores Netflix movies and TV shows using Tableau to understand co
 - Top 10 Genres
 - Content Trends by Year
 
+# Live Dashboard
+Explore the interactive Netflix dashboard on Tableau Public:(https://public.tableau.com/app/profile/vinodhini.c7323/viz/Netflix_17840099317970/Dashboard3)
+
 # AI-Assisted Analysis
 
 AI tools were used to support data interpretation, understand content trends, and improve business insights and recommendations. All final interpretations were reviewed against the actual dashboard findings.
@@ -35,4 +38,3 @@ AI tools were used to support data interpretation, understand content trends, an
 Vinodhini C
 
 "GitHub" (https://github.com/16vinodhini)
-"Dashboard" (https://public.tableau.com/app/profile/vinodhini.c7323/viz/Netflix_17840099317970/Dashboard3)
