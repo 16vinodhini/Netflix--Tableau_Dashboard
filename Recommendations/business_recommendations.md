@@ -1,11 +1,25 @@
 # Netflix – Business Recommendations
 
-1. Content Distribution: Explore opportunities to expand content availability across countries.
-2. Genre Analysis: Monitor genre trends to understand content diversity.
-3. Ratings Analysis: Review content ratings to understand audience suitability.
-4. Release Year Trends: Analyze changes in content releases over time.
-5. Content Balance: Maintain a balanced library of movies and TV shows.
+1. Content Distribution
+
+Continue maintaining a balanced content library while exploring opportunities to expand TV show availability.
+
+2. Genre-Based Strategy
+
+Drama, Comedy and Action are the leading genres. Netflix can monitor audience preferences and consider these genres when planning future content.
+
+3. Ratings Analysis
+
+The 4–5 rating group represents the largest share. Netflix can use rating trends to understand content performance.
+
+4. Release Year Trends
+
+Movies peaked in 2020, while TV shows peaked in 2025. Monitoring these trends can help identify changes in content availability.
+
+5. Content Balance
+
+Maintain a diverse selection of movies and TV shows to serve different audience preferences.
 
 # Conclusion
 
-These insights can support better understanding of Netflix's content library and content distribution patterns.
+These recommendations can help Netflix understand its content catalogue, monitor genre trends and make more informed content-planning decisions.
