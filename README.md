@@ -26,6 +26,10 @@ This project explores Netflix movies and TV shows using Tableau to understand co
 - Top 10 Genres
 - Content Trends by Year
 
+# AI-Assisted Analysis
+
+AI tools were used to support data interpretation, understand content trends, and improve business insights and recommendations. All final interpretations were reviewed against the actual dashboard findings.
+
 # Author
 
 Vinodhini C
